@@ -13,6 +13,9 @@ public class ShiftPlanFixed {
     private static final DateTimeFormatter DATE_FORMATTER = DateTimeFormatter.ofPattern("dd.MM.yyyy");
     private static final List<String> LOG = Collections.synchronizedList(new ArrayList<>());
 
+    private ShiftPlanFixed() {
+    }
+
     public static void main(String[] args) {
         // Характеризующий тест на исходном наборе при need = 2:
         // в ShiftPlanLegacy оставались Иванов (11.0 отсеян), Петров (0.0 подходит),
