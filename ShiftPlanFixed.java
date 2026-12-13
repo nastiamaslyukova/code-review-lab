@@ -111,16 +111,16 @@ public class ShiftPlanFixed {
         }
     }
 
-    private static void recordLog(String message) {
-        LOG.add(message);
+    private static void recordLog(String logEntry) {
+        LOG.add(logEntry);
     }
 
-    private static void check(String name, boolean condition) {
-        if (condition) {
-            System.out.println("[OK] " + name);
+    private static void check(String checkName, boolean isPassed) {
+        if (isPassed) {
+            System.out.println("[OK] " + checkName);
         } else {
-            System.out.println("[FAIL] " + name);
-            throw new AssertionError("Проверка не пройдена: " + name);
+            System.out.println("[FAIL] " + checkName);
+            throw new AssertionError("Проверка не пройдена: " + checkName);
         }
     }
 }
